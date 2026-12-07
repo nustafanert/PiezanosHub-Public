@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="README-tr.md">🇹🇷 Türkçe</a> | 🇬🇧 <b>English</b>
+</p>
+
 <p align="center">
   <img src="assets/icon.jpg" width="110" alt="Piezano's Hub icon">
 </p>
